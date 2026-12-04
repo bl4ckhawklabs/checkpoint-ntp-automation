@@ -1,7 +1,18 @@
 # Check Point NTP Automation
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python) ![SSH](https://img.shields.io/badge/Protocol-SSH-green) ![Check Point](https://img.shields.io/badge/Firewall-Check%20Point-red) ![Status](https://img.shields.io/badge/Status-Development-orange)
-
+![Python](https://img.shields.io/badge/Python-3.6%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Check Point](https://img.shields.io/badge/Check_Point-Firewall-EA1D2C?style=for-the-badge)
+![Paramiko](https://img.shields.io/badge/Library-Paramiko-3776AB?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Security-000000?style=for-the-badge&logo=hackthebox&logoColor=white)
+![SSH](https://img.shields.io/badge/Protocol-SSH-005571?style=for-the-badge&logo=openssh&logoColor=white)
+![NTP](https://img.shields.io/badge/Protocol-NTP-FF6600?style=for-the-badge)
+![Gaia](https://img.shields.io/badge/OS-Check_Point_Gaia-EA1D2C?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-Network-6A0DAD?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Multiplatform-0078D6?style=for-the-badge)
+![Network Security](https://img.shields.io/badge/Network-Security-217346?style=for-the-badge)
+![DevOps](https://img.shields.io/badge/DevOps-Automation-F05032?style=for-the-badge)
+![Ethical Use](https://img.shields.io/badge/Usage-Authorized_Only-red?style=for-the-badge)
+![bl4ckhawklabs](https://img.shields.io/badge/Developed_by-bl4ckhawklabs-000000?style=for-the-badge&logo=github&logoColor=white)
 ## Sobre o projeto
 
 Script desenvolvido em Python para automatizar a alteração e a verificação da configuração de servidores NTP (Network Time Protocol) em firewalls Check Point, utilizando conexões SSH por meio da biblioteca Paramiko.
